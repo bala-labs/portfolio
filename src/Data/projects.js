@@ -14,14 +14,5 @@ export const projects = [
         tech: "React, CSS, FastApi(Python)",
         link: "https://fitnest-gym-service.vercel.app",
         src: `${process.env.PUBLIC_URL}/assets/fitnest.jpeg`
-    }, 
-    {
-        id: "p3",
-        title: "SMARTCHAT",
-        description: "SmartChat is an AI Chat Application which is used to response to user queries.",
-        tech: "React, CSS, FastApi (Python)",
-        link: "https://smartchat-dev.vercel.app",
-        src: `${process.env.PUBLIC_URL}/assets/smartchat.jpeg`
-    }
-
+    },
 ];
