@@ -11,7 +11,7 @@ export const projects = [
         id: "p2",
         title: "FITNEST",
         description: "FitNest is a modern GYM focused on strength, fitness, and a healthier lifestyle.",
-        tech: "React, CSS, FastApi(Python)",
+        tech: "React, CSS, FastAPI (Python)",
         link: "https://fitnest-gym-service.vercel.app",
         src: `${process.env.PUBLIC_URL}/assets/fitnest.jpeg`
     },

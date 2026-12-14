@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import { exps } from '../Data/experience';
 import { skills } from '../Data/skills';
+import { resumePdfUrl, RESUME_FILENAME } from '../Utils/resume';
 
 const About = () => {
 
@@ -168,8 +169,8 @@ const About = () => {
                     </div>
                     <div className="resume-cta-actions">
                         <a
-                            href="../Resume/Balakrishnan_Resume.pdf"
-                            download="Balakrishnan_Resume.pdf"
+                            href={resumePdfUrl}
+                            download={RESUME_FILENAME}
                             className="resume-download-btn"
                         >
                             <i className="fa-solid fa-download"></i>

@@ -6,18 +6,36 @@ const ScrollTop = () => {
     const [isScroll, setIsScroll] = useState(false);
 
     useEffect(() => {
-        window.scrollTo(0, 0);
+        if (pathname === '/') {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
     }, [pathname]);
-    
-    document.body.onscroll = () => {
-        setIsScroll(window.scrollY !== 0);
-    }
+
+    useEffect(() => {
+        const handleScroll = () => {
+            setIsScroll(window.scrollY > 320);
+        };
+
+        handleScroll();
+        window.addEventListener('scroll', handleScroll, { passive: true });
+        return () => window.removeEventListener('scroll', handleScroll);
+    }, []);
+
+    const scrollToTop = () => {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    };
 
     return (
-        <button title='Go Top' onClick={() => window.scrollTo(0, 0)} className={`scroll-top ${isScroll && 'show'}`}>
-            <span className='fa fa-arrow-up'></span>
+        <button
+            type="button"
+            title="Back to top"
+            aria-label="Scroll back to top"
+            onClick={scrollToTop}
+            className={`scroll-top ${isScroll ? 'show' : ''}`}
+        >
+            <i className="fa-solid fa-arrow-up" aria-hidden="true"></i>
         </button>
     );
-}
+};
 
 export default ScrollTop;

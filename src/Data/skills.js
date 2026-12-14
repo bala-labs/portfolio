@@ -15,7 +15,7 @@ export const skills = [
         id: "back-end",
         title: "Back-End",
         icon: "fa-solid fa-server",
-        tools: "fastAPI"
+        tools: "FastAPI"
     },
     {
         id: "db",
